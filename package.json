@@ -1,0 +1,13 @@
+{
+  "name": "singleton-pattern",
+  "version": "1.0.0",
+  "description": "초급프로젝트 11주차 실습 - TypeScript Singleton 패턴 구현",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/main.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  }
+}
